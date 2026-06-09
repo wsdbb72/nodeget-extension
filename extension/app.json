@@ -1,0 +1,38 @@
+{
+  "name": "nodeget-xray-panel",
+  "version": "0.2.3",
+  "description": "在 NodeGet Dashboard 中管理被控节点的 Xray 配置、服务状态和分享链接。",
+  "extension_version": 1,
+  "author": "NodeGet Xray Panel",
+  "license": "MIT",
+  "repository": "https://github.com/wsdbb72/nodeget-extension",
+  "homepage": "https://github.com/wsdbb72/nodeget-extension",
+  "icon": "assets/icon.svg",
+  "routes": [
+    {
+      "type": "global",
+      "name": "Xray 配置管理",
+      "icon": "assets/route-icon.svg",
+      "entry": "index.html"
+    },
+    {
+      "type": "node",
+      "name": "Xray 配置管理",
+      "icon": "assets/route-icon.svg",
+      "entry": "index.html"
+    }
+  ],
+  "limits": [
+    {
+      "permissions": [
+        { "node_get": "list_all_agent_uuid" },
+        { "kv": { "read": "metadata_name" } },
+        { "task": { "create": "execute" } },
+        { "task": { "read": "execute" } }
+      ],
+      "scopes": [
+        { "global": null }
+      ]
+    }
+  ]
+}

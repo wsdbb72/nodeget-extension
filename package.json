@@ -1,0 +1,20 @@
+{
+  "name": "nodeget-xray-panel",
+  "version": "0.2.3",
+  "description": "NodeGet Dashboard extension for managing Xray configurations on agent nodes.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "clean": "node scripts/clean.mjs",
+    "test": "node tests/run.mjs",
+    "build": "npm run clean && vite build",
+    "package": "npm run build && node scripts/package.mjs"
+  },
+  "dependencies": {
+    "@vitejs/plugin-vue": "latest",
+    "vite": "latest",
+    "vue": "latest"
+  },
+  "devDependencies": {}
+}

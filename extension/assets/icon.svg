@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="NodeGet Xray Panel">
+  <rect width="128" height="128" rx="18" fill="#0b1018"/>
+  <rect x="14" y="14" width="100" height="100" rx="12" fill="#141c29" stroke="#263348" stroke-width="4"/>
+  <path d="M34 36h15l15 20 15-20h15L72 64l23 28H80L64 72 48 92H33l23-28L34 36Z" fill="#eef3f8"/>
+  <path d="M30 94h68" stroke="#3fb6a8" stroke-width="8" stroke-linecap="round"/>
+  <path d="M30 34h24M74 34h24" stroke="#68a7ff" stroke-width="8" stroke-linecap="round"/>
+</svg>
